@@ -1,0 +1,8 @@
+tempat foto
+hero-indonesia.jpg        (1600x686, rasio 21:9)
+tari-kecak.jpg, tari-saman.jpg, tari-pendet.jpg,
+upacara-ngaben.jpg, upacara-rambu-solo.jpg, upacara-sekaten.jpg,
+tradisi-pasola.jpg, tradisi-lompat-batu.jpg, tradisi-tabuik.jpg   (1200x900, rasio 4:3)
+wisata-bali.jpg, wisata-borobudur.jpg, wisata-raja-ampat.jpg,
+wisata-komodo.jpg, wisata-bromo.jpg, wisata-danau-toba.jpg        (1280x720, rasio 16:9)
+hotel-1.jpg sampai hotel-4.jpg                                    (1200x900, rasio 4:3)

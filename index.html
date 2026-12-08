@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Indonesian Tourism</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- HEADER + NAVIGASI -->
+  <header class="header">
+    <a href="#beranda" data-target="beranda" class="logo">
+      <span class="logo-serif">Indonesian</span><span class="logo-sans">Tourism</span>
+    </a>
+    <nav class="menu">
+      <a href="#beranda" data-target="beranda" class="aktif">Beranda</a>
+      <a href="#kebudayaan" data-target="kebudayaan">Kebudayaan</a>
+      <a href="#wisata" data-target="wisata">Tempat Wisata</a>
+      <a href="#hotel" data-target="hotel">Hotel Favorit</a>
+      <a href="#transaksi" data-target="transaksi">Transaksi</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ================= BERANDA ================= -->
+    <section id="beranda" class="bagian tampil">
+      <figure class="foto hero" data-file="foto1.jpg">
+        <img src="foto1.jpg" alt="Pemandangan Indonesia" onerror="this.parentElement.classList.add('kosong')">
+        <div class="hero-teks">
+          <p class="kecil">Majalah perjalanan Keliling Indonesia</p>
+          <h1>Indonesian Tourism</h1>
+          <p>Dari sawah terasering Bali sampai laut Raja Ampat: tarian, upacara, tempat wisata, dan hotel untuk perjalanan Anda.</p>
+          <button type="button" class="tombol" data-target="wisata">Lihat Tempat Wisata</button>
+        </div>
+      </figure>
+
+      <div class="pengantar">
+        <h2>Negeri dengan 17.000 pulau</h2>
+        <p>
+          Indonesia terdiri dari ratusan suku dan bahasa daerah. Setiap daerah punya tarian,
+          upacara, dan tradisi sendiri. Website ini merangkum kebudayaan, tempat wisata terbaik,
+          dan hotel favorit, lalu wisatawan bisa langsung membuat pesanan di menu Transaksi.
+        </p>
+        <ul class="fakta">
+          <li><b>17.000+</b> pulau</li>
+          <li><b>300+</b> kelompok etnik</li>
+          <li><b>700+</b> bahasa daerah</li>
+        </ul>
+      </div>
+
+      <h2 class="judul-bagian">Sorotan</h2>
+      <div class="galeri">
+        <a href="#wisata" data-target="wisata" class="g1">
+          <figure class="foto" data-file="foto2.jpg">
+            <img src="foto2.jpg" alt="Raja Ampat" onerror="this.parentElement.classList.add('kosong')">
+            <figcaption>Raja Ampat</figcaption>
+          </figure>
+        </a>
+        <a href="#kebudayaan" data-target="kebudayaan" class="g2">
+          <figure class="foto" data-file="foto3.jpg">
+            <img src="foto3.jpg" alt="Tari Kecak" onerror="this.parentElement.classList.add('kosong')">
+            <figcaption>Tari Kecak</figcaption>
+          </figure>
+        </a>
+        <a href="#wisata" data-target="wisata" class="g3">
+          <figure class="foto" data-file="foto4.jpg">
+            <img src="foto4.jpg" alt="Gunung Bromo" onerror="this.parentElement.classList.add('kosong')">
+            <figcaption>Gunung Bromo</figcaption>
+          </figure>
+        </a>
+        <a href="#wisata" data-target="wisata" class="g4">
+          <figure class="foto" data-file="foto5.jpg">
+            <img src="foto5.jpg" alt="Candi Borobudur" onerror="this.parentElement.classList.add('kosong')">
+            <figcaption>Candi Borobudur</figcaption>
+          </figure>
+        </a>
+      </div>
+    </section>
+
+    <!-- ================= KEBUDAYAAN ================= -->
+    <section id="kebudayaan" class="bagian">
+      <h2 class="judul-bagian">Kebudayaan Indonesia</h2>
+      <p class="intro">Keistimewaan etnik yang menarik: tarian, upacara adat, dan tradisi dari berbagai daerah.</p>
+      <div class="filter" id="filter-budaya">
+        <button type="button" class="aktif" data-kategori="Semua">Semua</button>
+        <button type="button" data-kategori="Tarian">Tarian</button>
+        <button type="button" data-kategori="Upacara Adat">Upacara Adat</button>
+        <button type="button" data-kategori="Tradisi">Tradisi</button>
+      </div>
+      <div id="daftar-budaya"></div>
+    </section>
+
+    <!-- ================= TEMPAT WISATA ================= -->
+    <section id="wisata" class="bagian">
+      <h2 class="judul-bagian">Tempat Wisata Terbaik di Indonesia</h2>
+      <p class="intro">Klik "Pesan Paket Ini" untuk langsung memilih destinasi di form Transaksi.</p>
+      <div id="daftar-wisata" class="grid-wisata"></div>
+    </section>
+
+    <!-- ================= HOTEL ================= -->
+    <section id="hotel" class="bagian">
+      <h2 class="judul-bagian">Daftar Hotel Favorit</h2>
+      <p class="intro">Harga adalah harga contoh per kamar per malam dan bisa berubah sewaktu-waktu.</p>
+      <div id="daftar-hotel"></div>
+    </section>
+
+    <!-- ================= TRANSAKSI ================= -->
+    <section id="transaksi" class="bagian">
+      <h2 class="judul-bagian">Transaksi Wisatawan</h2>
+      <p class="intro">Isi data perjalanan, lalu tekan Hitung Total atau Pesan Sekarang.</p>
+
+      <div class="dua-kolom">
+        <div id="form-transaksi">
+          <label for="nama">Nama lengkap</label>
+          <input type="text" id="nama" placeholder="Nama wisatawan">
+
+          <div class="baris-2">
+            <div>
+              <label for="email">Email</label>
+              <input type="text" id="email" placeholder="contoh@email.com">
+            </div>
+            <div>
+              <label for="telepon">No. telepon</label>
+              <input type="text" id="telepon" placeholder="08xxxxxxxxxx">
+            </div>
+          </div>
+
+          <label for="destinasi">Paket destinasi</label>
+          <select id="destinasi"></select>
+
+          <label for="hotel-pilih">Hotel</label>
+          <select id="hotel-pilih"></select>
+
+          <label for="tanggal">Tanggal kunjungan</label>
+          <input type="date" id="tanggal">
+
+          <div class="baris-2">
+            <div>
+              <label for="tamu">Jumlah tamu</label>
+              <input type="number" id="tamu" min="1" value="1">
+            </div>
+            <div>
+              <label for="malam">Jumlah malam</label>
+              <input type="number" id="malam" min="1" value="1">
+            </div>
+          </div>
+
+          <div class="tombol-baris">
+            <button type="button" class="tombol" id="btn-hitung">Hitung Total</button>
+            <button type="button" class="tombol" id="btn-pesan">Pesan Sekarang</button>
+            <button type="button" class="tombol sekunder" id="btn-reset">Reset</button>
+          </div>
+          <p id="pesan-error" class="error"></p>
+        </div>
+
+        <div id="ringkasan">
+          <h3>Ringkasan Transaksi</h3>
+          <p class="catatan">Ringkasan akan tampil di sini setelah Anda menekan tombol di sebelah kiri.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Tugas Pertemuan XXI - Studi Kasus. Dikerjakan secara individu. Foto: milik pemegang hak cipta masing-masing, dipakai untuk keperluan tugas.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
